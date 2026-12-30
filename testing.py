@@ -9,6 +9,6 @@ image = readImage(".\\images (1).jpg", 'HSV')
 plt.imshow(image)
 plt.show()
 
-mask = get_mask_in_range(image, 'RBG', np.array([0, 0, 0]), np.array([20, 255, 100]))
+mask = get_mask_in_range(image, np.array([0, 0, 0]), np.array([20, 255, 100]))
 plt.imshow(mask)
 plt.show()
